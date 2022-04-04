@@ -19,6 +19,7 @@
 - Esconder texto de compra por quantidade quando promoção relampago tiver valor menor (https://github.com/pedidopago/pp-ecommerce/issues/1157)
 - Página /pedido-realizado (https://github.com/pedidopago/planning/issues/940)
 - Encaminhar para URL com cupom de desconto já inserido. (https://github.com/pedidopago/planning/issues/908)
+- Listar os demais ativos da fórmula (https://github.com/pedidopago/planning/issues/907)
 
 
 ## Lista de atividades do Admin (Back-end + front-end):
@@ -57,7 +58,6 @@
 - Falha na busca de valor do produto (https://github.com/pedidopago/planning/issues/915)
 - Verificar caso em que a atualização de pagamento no MS-Payment não chamou atualização no MS-order (https://github.com/pedidopago/planning/issues/933)
 - Tempo de fechamento do pedido excedente (https://github.com/pedidopago/planning/issues/917)
-- Listar os demais ativos da fórmula (https://github.com/pedidopago/planning/issues/907)
 #### _Implementações e melhorias_
 - Mensagens de clientes que pagaram pedidos nos útimos 4 dias deve ir para o pedido recem-pago (https://github.com/pedidopago/planning/issues/935)
 - Prazo de entrega não deve disponibilizar datas que a farmácia está fechada (https://github.com/pedidopago/planning/issues/931)
