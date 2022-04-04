@@ -1,4 +1,4 @@
-                                                                   **Pedido Pago Internet Eireli-ME**
+                                                                     Pedido Pago Internet Eireli-ME
 
                                                                        CNPJ: 14.657.392/0001-70
 
