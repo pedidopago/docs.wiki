@@ -36,8 +36,5 @@
 - Encaminhar para URL com cupom de desconto já inserido. (https://github.com/pedidopago/planning/issues/908)
 - Listar os demais ativos da fórmula (https://github.com/pedidopago/planning/issues/907)
 
-
-
-
-##### Total de atividades: 10
+##### Total de atividades: 35
 
