@@ -18,6 +18,8 @@
 - Tempo de resposta ao cliente no Moby (https://github.com/pedidopago/planning/issues/927)
 - Corrigir data de nascimento e info de pagamento para pedidos pagos e nomes divergentes do produto (https://github.com/pedidopago/planning/issues/925)
 - Tempo de fechamento do pedido excedente (https://github.com/pedidopago/planning/issues/917)
+- Valor via PIX apresentado na tela do produto esta errado (https://github.com/pedidopago/pp-ecommerce/issues/1155)
+
 
 ### Implementações e melhorias
 
@@ -39,7 +41,8 @@
 - Reconhecer o vendedor do ERP (https://github.com/pedidopago/planning/issues/913)
 - CHATBOT identificando-se como robô (https://github.com/pedidopago/planning/issues/950)
 - Respeitar fluxo da pergunta para captar o dado (https://github.com/pedidopago/planning/issues/951)
+- Página /pedido-realizado (https://github.com/pedidopago/planning/issues/940)
+- Esconder texto de compra por quantidade quando promoção relampago tiver valor menor (https://github.com/pedidopago/pp-ecommerce/issues/1157)
 
-
-##### Total de atividades: 37
+##### Total de atividades: 42
 
