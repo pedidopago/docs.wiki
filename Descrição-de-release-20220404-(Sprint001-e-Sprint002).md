@@ -1,5 +1,6 @@
 ## Descrição de release
 ### N° do documento: 20220404
+### Versão front-end admin gerado: [2.1.6](https://github.com/pedidopago/pp-admin/releases/tag/2.1.6)
 ### Data de lançamento: 04/04/2022
 
 
