@@ -15,7 +15,9 @@
 - Exibindo preços em divergência no E-commerce (https://github.com/pedidopago/planning/issues/914)
 - Falha ao verificar CPF válido (https://github.com/pedidopago/planning/issues/946)
 - Verificar caso em que a atualização de pagamento no MS-Payment não chamou atualização no MS-order (https://github.com/pedidopago/planning/issues/933)
-
+- Tempo de resposta ao cliente no Moby (https://github.com/pedidopago/planning/issues/927)
+- Corrigir data de nascimento e info de pagamento para pedidos pagos e nomes divergentes do produto (https://github.com/pedidopago/planning/issues/925)
+- Tempo de fechamento do pedido excedente (https://github.com/pedidopago/planning/issues/917)
 
 ### Implementações e melhorias
 
@@ -28,7 +30,11 @@
 - Corrigir fluxo no CHATBOT quando cliente responde CPF marcando a pergunta (https://github.com/pedidopago/planning/issues/937)
 - Verificar caso em que a atualização de pagamento no MS-Payment não chamou atualização no MS-order (https://github.com/pedidopago/planning/issues/933)
 - Ms-Order não está enviando os status CREATED and APPROVED (https://github.com/pedidopago/planning/issues/929)
-
+- Botão de whatsapp redirecionar clientes de e-commerce para chatbot. (https://github.com/pedidopago/planning/issues/920)
+- Calcular data de retirada desconsiderando finais de semana. (https://github.com/pedidopago/planning/issues/918)
+- Alterar frase da captação de CPF no chatbot (https://github.com/pedidopago/planning/issues/916)
+- Encaminhar para URL com cupom de desconto já inserido. (https://github.com/pedidopago/planning/issues/908)
+- Listar os demais ativos da fórmula (https://github.com/pedidopago/planning/issues/907)
 
 
 
