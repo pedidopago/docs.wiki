@@ -44,6 +44,7 @@
 - Respeitar fluxo da pergunta para captar o dado (https://github.com/pedidopago/planning/issues/951)
 - Página /pedido-realizado (https://github.com/pedidopago/planning/issues/940)
 - Esconder texto de compra por quantidade quando promoção relampago tiver valor menor (https://github.com/pedidopago/pp-ecommerce/issues/1157)
+- Implementar display id na lista de pedido e nos detalhes do pedido (https://github.com/pedidopago/planning/issues/922)
 
 ##### Total de atividades: 42
 
