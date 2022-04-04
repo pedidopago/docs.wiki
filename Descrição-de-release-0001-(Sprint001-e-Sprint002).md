@@ -35,6 +35,10 @@
 - Alterar frase da captação de CPF no chatbot (https://github.com/pedidopago/planning/issues/916)
 - Encaminhar para URL com cupom de desconto já inserido. (https://github.com/pedidopago/planning/issues/908)
 - Listar os demais ativos da fórmula (https://github.com/pedidopago/planning/issues/907)
+- Alterar atualização do preço no elastic search (https://github.com/pedidopago/planning/issues/924)
+- Reconhecer o vendedor do ERP (https://github.com/pedidopago/planning/issues/913)
 
-##### Total de atividades: 35
+
+
+##### Total de atividades: 37
 
