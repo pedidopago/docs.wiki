@@ -1,5 +1,6 @@
 ## Descrição de release
 ### N° do documento: 20220404
+### Versão do sistema: 
 ### Data de lançamento: 04/04/2022
 
 ## Lista de atividades continas no lançamento:
