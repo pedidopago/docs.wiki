@@ -1,0 +1,37 @@
+## Descrição de release
+### N° do documento: 0001
+### Data de lançamento: 04/04/2022
+
+## Lista de atividades continas no lançamento:
+
+### Correçoes de bugs
+
+- Mensangens dos atendentes não estão chegando para o cliente após a confirmação de pagamento (https://github.com/pedidopago/planning/issues/934)
+- Saudação errada quando cliente solicita orçamento pelo site (https://github.com/pedidopago/planning/issues/932)
+- Lixo de dados no banco do Moby (https://github.com/pedidopago/planning/issues/928)
+- Link com detalhes do pedido aprovado quebrando (https://github.com/pedidopago/planning/issues/926)
+- Nome do produto divergente do que está no Fórmula Certa (https://github.com/pedidopago/planning/issues/923)
+- Falha na busca de valor do produto (https://github.com/pedidopago/planning/issues/915)
+- Exibindo preços em divergência no E-commerce (https://github.com/pedidopago/planning/issues/914)
+- Falha ao verificar CPF válido (https://github.com/pedidopago/planning/issues/946)
+- Verificar caso em que a atualização de pagamento no MS-Payment não chamou atualização no MS-order (https://github.com/pedidopago/planning/issues/933)
+
+
+### Implementações e melhorias
+
+- Mensagens de clientes que pagaram pedidos nos útimos 4 dias deve ir para o pedido recem-pago (https://github.com/pedidopago/planning/issues/935)
+- Prazo de entrega não deve disponibilizar datas que a farmácia está fechada (https://github.com/pedidopago/planning/issues/931)
+- Melhorar multiplas chamadas de APIs no CART (https://github.com/pedidopago/planning/issues/912)
+- Alterar texto no fluxo de chatbot ao captar CPF e Nome do cliente (https://github.com/pedidopago/planning/issues/952)
+- Ajustar permissão padrões do agent na store para a tela de marketing (https://github.com/pedidopago/planning/issues/948)
+- Alterar mensagem de enviada via SMS na verificação de duas etapas (https://github.com/pedidopago/planning/issues/939)
+- Corrigir fluxo no CHATBOT quando cliente responde CPF marcando a pergunta (https://github.com/pedidopago/planning/issues/937)
+- Verificar caso em que a atualização de pagamento no MS-Payment não chamou atualização no MS-order (https://github.com/pedidopago/planning/issues/933)
+- Ms-Order não está enviando os status CREATED and APPROVED (https://github.com/pedidopago/planning/issues/929)
+
+
+
+
+
+##### Total de atividades: 10
+
