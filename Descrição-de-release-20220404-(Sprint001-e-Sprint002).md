@@ -1,10 +1,10 @@
 ## Descrição de release
-### N° do documento: 0001
+### N° do documento: 20220404
 ### Data de lançamento: 04/04/2022
 
 ## Lista de atividades continas no lançamento:
 
-### Correçoes de bugs
+### _Correçoes de bugs_
 
 - Mensangens dos atendentes não estão chegando para o cliente após a confirmação de pagamento (https://github.com/pedidopago/planning/issues/934)
 - Saudação errada quando cliente solicita orçamento pelo site (https://github.com/pedidopago/planning/issues/932)
@@ -21,7 +21,7 @@
 - Valor via PIX apresentado na tela do produto esta errado (https://github.com/pedidopago/pp-ecommerce/issues/1155)
 
 
-### Implementações e melhorias
+### _Implementações e melhorias_
 
 - Mensagens de clientes que pagaram pedidos nos útimos 4 dias deve ir para o pedido recem-pago (https://github.com/pedidopago/planning/issues/935)
 - Prazo de entrega não deve disponibilizar datas que a farmácia está fechada (https://github.com/pedidopago/planning/issues/931)
