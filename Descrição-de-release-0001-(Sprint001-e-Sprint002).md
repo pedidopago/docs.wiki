@@ -37,7 +37,8 @@
 - Listar os demais ativos da fórmula (https://github.com/pedidopago/planning/issues/907)
 - Alterar atualização do preço no elastic search (https://github.com/pedidopago/planning/issues/924)
 - Reconhecer o vendedor do ERP (https://github.com/pedidopago/planning/issues/913)
-
+- CHATBOT identificando-se como robô (https://github.com/pedidopago/planning/issues/950)
+- Respeitar fluxo da pergunta para captar o dado (https://github.com/pedidopago/planning/issues/951)
 
 
 ##### Total de atividades: 37
