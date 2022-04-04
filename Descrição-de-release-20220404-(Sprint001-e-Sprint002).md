@@ -67,5 +67,5 @@
 - Calcular data de retirada desconsiderando finais de semana. (https://github.com/pedidopago/planning/issues/918)
 - Alterar atualização do preço no elastic search (https://github.com/pedidopago/planning/issues/924)
 
-##### Total de atividades: 38
+##### Total de atividades: 40
 
