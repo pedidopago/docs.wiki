@@ -5,7 +5,7 @@
 
 ## Lista de atividades continas no lançamento:
 
-### _Correçoes de bugs_
+### _Correções de bugs_
 
 - Mensangens dos atendentes não estão chegando para o cliente após a confirmação de pagamento (https://github.com/pedidopago/planning/issues/934)
 - Saudação errada quando cliente solicita orçamento pelo site (https://github.com/pedidopago/planning/issues/932)
