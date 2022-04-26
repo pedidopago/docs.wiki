@@ -10,7 +10,7 @@
 - [Adicionar 01 , 02 e 03 no seletor do ChatBot e remover "Filho" do bad list](https://github.com/pedidopago/planning/issues/1030)
 
 #### _Implementações e melhorias_
-https://github.com/pedidopago/planning/issues/1020
+- https://github.com/pedidopago/planning/issues/1020
 - [Alterar a exibição de número de pedido para número de solicitação](https://github.com/pedidopago/planning/issues/1027)
 
 ## Lista de atividades do Admin (Back-end + front-end):
